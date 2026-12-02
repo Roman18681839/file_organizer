@@ -44,6 +44,11 @@ std::string category_for(const fs::path& file) {
         return "Audio";
         }
 
+    if (extension == ".zip" || extension == ".7z" || extension == ".rar" ||
+        extension == ".tar" || extension == ".gz") {
+        return "Archives";
+        }
+
     
 
 }
