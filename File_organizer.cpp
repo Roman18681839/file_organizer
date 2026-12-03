@@ -49,7 +49,21 @@ std::string category_for(const fs::path& file) {
         return "Archives";
         }
 
-    
+    if (extension == ".cpp" || extension == ".h" || extension == ".hpp" ||
+        extension == ".c" || extension == ".py" || extension == ".js" ||
+        extension == ".html" || extension == ".css" || extension == ".json") {
+        return "Code";
+        }
 
+        return "Other";
+}
+
+fs::path unused_destination(const fs::path& folder, const fs::path& original_name) {
+    fs::path candidate = folder / original_name;
+    if (!fs::exists(candidate)) {
+        return candidate;
+    }
+
+    
 }
  
